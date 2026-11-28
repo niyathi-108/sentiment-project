@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+data/Reviews.csv
+data/scored_reviews.csv
+models/

@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+streamlit
+# optional extras: picked up automatically by src/features.py when installed
+vaderSentiment
+textblob
+xgboost
